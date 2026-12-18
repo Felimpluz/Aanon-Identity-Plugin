@@ -4,8 +4,9 @@
 
     <groupId>com.aanon.identity</groupId>
     <artifactId>AanonIdentity</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0-rc1</version>
 
+    <properties><maven.compiler.release>17</maven.compiler.release></properties>
     <repositories>
         <repository>
             <id>papermc-repo</id>
@@ -14,10 +15,11 @@
     </repositories>
 
     <dependencies>
+        <dependency><groupId>com.google.code.gson</groupId><artifactId>gson</artifactId><version>2.10.1</version><scope>provided</scope></dependency>
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>1.21-R0.1-SNAPSHOT</version>
+            <version>1.20.1-R0.1-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>

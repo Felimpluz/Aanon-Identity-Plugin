@@ -1,5 +1,12 @@
 name: AanonIdentity
-version: 1.0.0
+version: 1.1.0-rc1
 main: com.aanon.identity.AanonIdentity
-api-version: '1.21'
+api-version: '1.20'
 description: Plugin de validación para servidores.
+commands:
+  a:
+    permission: aanon.admin
+    usage: /a estado | /a verificar <jugador> | /a vincular <jugador> <id-discord>
+permissions:
+  aanon.admin:
+    default: op
